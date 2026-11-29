@@ -1,0 +1,56 @@
+{
+  "formula_hash": "c5fd12366e66b5c00feedeb43f66622b4e4b33dc83465cb1cd0b83f395f585db",
+  "config_hash": "2f54ec9caa2e84726708350bb9fd6c7c699092837ac2aa211aa3601aeb4b8651",
+  "selection_status": "diagnostic_no_corridor_candidate",
+  "selection_rule": "minimum-worst-split-corridor-violation",
+  "expression": {
+    "type": "unary",
+    "function": "tan",
+    "operand": {
+      "type": "power",
+      "base": {
+        "type": "parameter",
+        "parameter": {
+          "name": "p0",
+          "value": 4.197528776820152e-11,
+          "lower": -30.0,
+          "upper": 30.0,
+          "optimizable": true,
+          "nonlinear": false
+        }
+      },
+      "exponent": {
+        "type": "constant",
+        "value": -0.9136720223484921
+      }
+    }
+  },
+  "readable": "tan((p0)^(-0.913672022348492))",
+  "resolved": "tan((4.19752877682015e-11)^(-0.913672022348492))",
+  "parameters": [
+    {
+      "name": "p0",
+      "value": 4.197528776820152e-11,
+      "lower": -30.0,
+      "upper": 30.0,
+      "optimizable": true,
+      "nonlinear": false
+    }
+  ],
+  "complexity": {
+    "node_count": 4,
+    "depth": 3,
+    "free_parameters": 1,
+    "nonlinear_parameters": 0
+  },
+  "refit": {
+    "status": "converged",
+    "method": "bounded-nelder-mead",
+    "mse": 9.331106186527503,
+    "rmse": 3.054685939098732,
+    "objective_evaluations": 4,
+    "iterations": 2,
+    "elapsed_seconds": 0.0004314580000936985,
+    "message": "Optimization terminated successfully."
+  }
+}

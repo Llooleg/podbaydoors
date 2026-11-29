@@ -1,0 +1,308 @@
+{
+  "run_id": "20261129T002303+0300_seed42",
+  "development": {
+    "count": 80,
+    "mae": 2.400132638650276,
+    "mse": 8.725059298027512,
+    "mape": 11.37856698330619,
+    "rmse": 2.953821135076989,
+    "error_variance": 8.832911392405062,
+    "coverage_5_actual": 0.35,
+    "coverage_5_prediction": 0.35,
+    "corridor_fraction": 0.05,
+    "corridor_reference": "actual",
+    "minimum_coverage": 0.95,
+    "corridor_coverage": 0.35,
+    "corridor_satisfied": false,
+    "undefined_actual_count": 0,
+    "undefined_prediction_count": 0,
+    "mape_reason": null,
+    "error_variance_reason": null
+  },
+  "control": {
+    "count": 20,
+    "mae": 1.7500589505112338,
+    "mse": 4.849233990870238,
+    "mape": 8.795463416906534,
+    "rmse": 2.2020976342728855,
+    "error_variance": 4.660526315789474,
+    "coverage_5_actual": 0.5,
+    "coverage_5_prediction": 0.5,
+    "corridor_fraction": 0.05,
+    "corridor_reference": "actual",
+    "minimum_coverage": 0.95,
+    "corridor_coverage": 0.5,
+    "corridor_satisfied": false,
+    "undefined_actual_count": 0,
+    "undefined_prediction_count": 0,
+    "mape_reason": null,
+    "error_variance_reason": null
+  },
+  "control_evaluated_after_freeze": true,
+  "selected_cross_validation": {
+    "structural_key": "{\"type\":\"constant\",\"value\":21.999410494887663}",
+    "complexity": {
+      "node_count": 1,
+      "depth": 1,
+      "free_parameters": 0,
+      "nonlinear_parameters": 0
+    },
+    "weighted_complexity": 1.0,
+    "aggregate_metrics": {
+      "mae": {
+        "mean": 2.4002358020449353,
+        "standard_deviation": 0.5293730798289042,
+        "split_count": 3,
+        "reason": null
+      },
+      "mse": {
+        "mean": 9.267060017591168,
+        "standard_deviation": 3.1904339930422507,
+        "split_count": 3,
+        "reason": null
+      },
+      "rmse": {
+        "mean": 3.009766299449094,
+        "standard_deviation": 0.5590619468694954,
+        "split_count": 3,
+        "reason": null
+      },
+      "mape": {
+        "mean": 11.248953692035478,
+        "standard_deviation": 2.496272210760543,
+        "split_count": 3,
+        "reason": null
+      },
+      "error_variance": {
+        "mean": 8.977777777777778,
+        "standard_deviation": 2.889914347912685,
+        "split_count": 3,
+        "reason": null
+      },
+      "corridor_coverage": {
+        "mean": 0.39999999999999997,
+        "standard_deviation": 0.1,
+        "split_count": 3,
+        "reason": null
+      },
+      "coverage_5_actual": {
+        "mean": 0.39999999999999997,
+        "standard_deviation": 0.1,
+        "split_count": 3,
+        "reason": null
+      },
+      "coverage_5_prediction": {
+        "mean": 0.39999999999999997,
+        "standard_deviation": 0.1,
+        "split_count": 3,
+        "reason": null
+      }
+    },
+    "folds": [
+      {
+        "split_index": 0,
+        "rejection_reasons": {},
+        "candidate": {
+          "structural_key": "{\"type\":\"constant\",\"value\":21.999410494887663}",
+          "expression": {
+            "type": "constant",
+            "value": 21.999410494887663
+          },
+          "formula": "21.9994104948877",
+          "resolved_formula": "21.9994104948877",
+          "complexity": {
+            "node_count": 1,
+            "depth": 1,
+            "free_parameters": 0,
+            "nonlinear_parameters": 0
+          },
+          "weighted_complexity": 1.0,
+          "train_metrics": {
+            "count": 50,
+            "mae": 2.4000707406134807,
+            "mse": 8.399858866289316,
+            "mape": 11.456334958068618,
+            "rmse": 2.8982510012573646,
+            "error_variance": 8.55673469387755,
+            "coverage_5_actual": 0.32,
+            "coverage_5_prediction": 0.32,
+            "corridor_fraction": 0.05,
+            "corridor_reference": "actual",
+            "minimum_coverage": 0.95,
+            "corridor_coverage": 0.32,
+            "corridor_satisfied": false,
+            "undefined_actual_count": 0,
+            "undefined_prediction_count": 0,
+            "mape_reason": null,
+            "error_variance_reason": null
+          },
+          "validation_metrics": {
+            "count": 10,
+            "mae": 1.8,
+            "mse": 5.599528743426407,
+            "mape": 8.491784532188671,
+            "rmse": 2.3663323400203966,
+            "error_variance": 6.044444444444445,
+            "coverage_5_actual": 0.5,
+            "coverage_5_prediction": 0.5,
+            "corridor_fraction": 0.05,
+            "corridor_reference": "actual",
+            "minimum_coverage": 0.95,
+            "corridor_coverage": 0.5,
+            "corridor_satisfied": false,
+            "undefined_actual_count": 0,
+            "undefined_prediction_count": 0,
+            "mape_reason": null,
+            "error_variance_reason": null
+          },
+          "optimization": {
+            "status": "converged",
+            "method": "none",
+            "mse": 8.399858866289316,
+            "rmse": 2.8982510012573646,
+            "objective_evaluations": 1,
+            "iterations": 0,
+            "elapsed_seconds": 1.6457983292639256e-05,
+            "message": "no movable parameters"
+          }
+        }
+      },
+      {
+        "split_index": 1,
+        "rejection_reasons": {},
+        "candidate": {
+          "structural_key": "{\"type\":\"constant\",\"value\":21.999410494887663}",
+          "expression": {
+            "type": "constant",
+            "value": 21.999410494887663
+          },
+          "formula": "21.9994104948877",
+          "resolved_formula": "21.9994104948877",
+          "complexity": {
+            "node_count": 1,
+            "depth": 1,
+            "free_parameters": 0,
+            "nonlinear_parameters": 0
+          },
+          "weighted_complexity": 1.0,
+          "train_metrics": {
+            "count": 60,
+            "mae": 2.3000589505112337,
+            "mse": 7.933137179145499,
+            "mape": 10.96224322042196,
+            "rmse": 2.8165825354754825,
+            "error_variance": 8.03954802259887,
+            "coverage_5_actual": 0.35,
+            "coverage_5_prediction": 0.35,
+            "corridor_fraction": 0.05,
+            "corridor_reference": "actual",
+            "minimum_coverage": 0.95,
+            "corridor_coverage": 0.35,
+            "corridor_satisfied": false,
+            "undefined_actual_count": 0,
+            "undefined_prediction_count": 0,
+            "mape_reason": null,
+            "error_variance_reason": null
+          },
+          "validation_metrics": {
+            "count": 10,
+            "mae": 2.80047160408987,
+            "mse": 11.402122565920692,
+            "mape": 11.899603784379426,
+            "rmse": 3.3767029134824242,
+            "error_variance": 9.066666666666666,
+            "coverage_5_actual": 0.3,
+            "coverage_5_prediction": 0.3,
+            "corridor_fraction": 0.05,
+            "corridor_reference": "actual",
+            "minimum_coverage": 0.95,
+            "corridor_coverage": 0.3,
+            "corridor_satisfied": false,
+            "undefined_actual_count": 0,
+            "undefined_prediction_count": 0,
+            "mape_reason": null,
+            "error_variance_reason": null
+          },
+          "optimization": {
+            "status": "converged",
+            "method": "none",
+            "mse": 7.933137179145499,
+            "rmse": 2.8165825354754825,
+            "objective_evaluations": 1,
+            "iterations": 0,
+            "elapsed_seconds": 1.6792037058621645e-05,
+            "message": "no movable parameters"
+          }
+        }
+      },
+      {
+        "split_index": 2,
+        "rejection_reasons": {},
+        "candidate": {
+          "structural_key": "{\"type\":\"constant\",\"value\":21.999410494887663}",
+          "expression": {
+            "type": "constant",
+            "value": 21.999410494887663
+          },
+          "formula": "21.9994104948877",
+          "resolved_formula": "21.9994104948877",
+          "complexity": {
+            "node_count": 1,
+            "depth": 1,
+            "free_parameters": 0,
+            "nonlinear_parameters": 0
+          },
+          "weighted_complexity": 1.0,
+          "train_metrics": {
+            "count": 70,
+            "mae": 2.3715464724510387,
+            "mse": 8.428706520113384,
+            "mape": 11.096151872415884,
+            "rmse": 2.903223470577727,
+            "error_variance": 8.537474120082816,
+            "coverage_5_actual": 0.34285714285714286,
+            "coverage_5_prediction": 0.34285714285714286,
+            "corridor_fraction": 0.05,
+            "corridor_reference": "actual",
+            "minimum_coverage": 0.95,
+            "corridor_coverage": 0.34285714285714286,
+            "corridor_satisfied": false,
+            "undefined_actual_count": 0,
+            "undefined_prediction_count": 0,
+            "mape_reason": null,
+            "error_variance_reason": null
+          },
+          "validation_metrics": {
+            "count": 10,
+            "mae": 2.600235802044935,
+            "mse": 10.799528743426407,
+            "mape": 13.355472759538339,
+            "rmse": 3.2862636448444618,
+            "error_variance": 11.822222222222221,
+            "coverage_5_actual": 0.4,
+            "coverage_5_prediction": 0.4,
+            "corridor_fraction": 0.05,
+            "corridor_reference": "actual",
+            "minimum_coverage": 0.95,
+            "corridor_coverage": 0.4,
+            "corridor_satisfied": false,
+            "undefined_actual_count": 0,
+            "undefined_prediction_count": 0,
+            "mape_reason": null,
+            "error_variance_reason": null
+          },
+          "optimization": {
+            "status": "converged",
+            "method": "none",
+            "mse": 8.428706520113384,
+            "rmse": 2.903223470577727,
+            "objective_evaluations": 1,
+            "iterations": 0,
+            "elapsed_seconds": 2.0832987502217293e-05,
+            "message": "no movable parameters"
+          }
+        }
+      }
+    ]
+  }
+}

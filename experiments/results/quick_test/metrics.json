@@ -1,0 +1,276 @@
+{
+  "run_id": "quick_test",
+  "development": {
+    "count": 81,
+    "mae": 2.4367529333192133,
+    "mse": 9.331106186527503,
+    "mape": 11.991707791398643,
+    "rmse": 3.054685939098732,
+    "error_variance": 8.73611111111111,
+    "coverage_5_actual": 0.4074074074074074,
+    "coverage_5_prediction": 0.4074074074074074,
+    "corridor_fraction": 0.05,
+    "corridor_reference": "actual",
+    "minimum_coverage": 0.95,
+    "corridor_coverage": 0.4074074074074074,
+    "corridor_satisfied": false,
+    "undefined_actual_count": 0,
+    "undefined_prediction_count": 0,
+    "mape_reason": null,
+    "error_variance_reason": null
+  },
+  "control": {
+    "count": 20,
+    "mae": 1.9250795039542516,
+    "mse": 6.754337593324307,
+    "mape": 9.94122427603826,
+    "rmse": 2.5989108475136864,
+    "error_variance": 4.660526315789474,
+    "coverage_5_actual": 0.55,
+    "coverage_5_prediction": 0.55,
+    "corridor_fraction": 0.05,
+    "corridor_reference": "actual",
+    "minimum_coverage": 0.95,
+    "corridor_coverage": 0.55,
+    "corridor_satisfied": false,
+    "undefined_actual_count": 0,
+    "undefined_prediction_count": 0,
+    "mape_reason": null,
+    "error_variance_reason": null
+  },
+  "control_evaluated_after_freeze": true,
+  "selected_cross_validation": {
+    "structural_key": "{\"function\":\"tan\",\"operand\":{\"base\":{\"type\":\"parameter\"},\"exponent\":{\"type\":\"constant\",\"value\":-0.9136720223484921},\"type\":\"power\"},\"type\":\"unary\"}",
+    "complexity": {
+      "node_count": 4,
+      "depth": 3,
+      "free_parameters": 1,
+      "nonlinear_parameters": 0
+    },
+    "weighted_complexity": 4.5,
+    "aggregate_metrics": {
+      "mae": {
+        "mean": 2.3498409920914964,
+        "standard_deviation": 0.3537782617340039,
+        "split_count": 2,
+        "reason": null
+      },
+      "mse": {
+        "mean": 10.640764289941908,
+        "standard_deviation": 2.2993338301302955,
+        "split_count": 2,
+        "reason": null
+      },
+      "rmse": {
+        "mean": 3.2524283842269233,
+        "standard_deviation": 0.3534795479711737,
+        "split_count": 2,
+        "reason": null
+      },
+      "mape": {
+        "mean": 11.537046299082334,
+        "standard_deviation": 3.3221417648031575,
+        "split_count": 2,
+        "reason": null
+      },
+      "error_variance": {
+        "mean": 10.444444444444443,
+        "standard_deviation": 1.948472019269597,
+        "split_count": 2,
+        "reason": null
+      },
+      "corridor_coverage": {
+        "mean": 0.55,
+        "standard_deviation": 0.07071067811865474,
+        "split_count": 2,
+        "reason": null
+      },
+      "coverage_5_actual": {
+        "mean": 0.55,
+        "standard_deviation": 0.07071067811865474,
+        "split_count": 2,
+        "reason": null
+      },
+      "coverage_5_prediction": {
+        "mean": 0.55,
+        "standard_deviation": 0.07071067811865474,
+        "split_count": 2,
+        "reason": null
+      }
+    },
+    "folds": [
+      {
+        "split_index": 0,
+        "rejection_reasons": {},
+        "candidate": {
+          "structural_key": "{\"function\":\"tan\",\"operand\":{\"base\":{\"type\":\"parameter\"},\"exponent\":{\"type\":\"constant\",\"value\":-0.9136720223484921},\"type\":\"power\"},\"type\":\"unary\"}",
+          "expression": {
+            "type": "unary",
+            "function": "tan",
+            "operand": {
+              "type": "power",
+              "base": {
+                "type": "parameter",
+                "parameter": {
+                  "name": "p0",
+                  "value": 4.197528776820152e-11,
+                  "lower": -30.0,
+                  "upper": 30.0,
+                  "optimizable": true,
+                  "nonlinear": false
+                }
+              },
+              "exponent": {
+                "type": "constant",
+                "value": -0.9136720223484921
+              }
+            }
+          },
+          "formula": "tan((p0)^(-0.913672022348492))",
+          "resolved_formula": "tan((4.19752877682015e-11)^(-0.913672022348492))",
+          "complexity": {
+            "node_count": 4,
+            "depth": 3,
+            "free_parameters": 1,
+            "nonlinear_parameters": 0
+          },
+          "weighted_complexity": 4.5,
+          "train_metrics": {
+            "count": 61,
+            "mae": 2.4652486517545302,
+            "mse": 8.901710087047372,
+            "mape": 12.140777133141697,
+            "rmse": 2.9835733755092018,
+            "error_variance": 7.916939890710382,
+            "coverage_5_actual": 0.36065573770491804,
+            "coverage_5_prediction": 0.36065573770491804,
+            "corridor_fraction": 0.05,
+            "corridor_reference": "actual",
+            "minimum_coverage": 0.95,
+            "corridor_coverage": 0.36065573770491804,
+            "corridor_satisfied": false,
+            "undefined_actual_count": 0,
+            "undefined_prediction_count": 0,
+            "mape_reason": null,
+            "error_variance_reason": null
+          },
+          "validation_metrics": {
+            "count": 10,
+            "mae": 2.0996819841829932,
+            "mse": 9.014889746445139,
+            "mape": 9.187937329126978,
+            "rmse": 3.002480598845751,
+            "error_variance": 9.066666666666666,
+            "coverage_5_actual": 0.6,
+            "coverage_5_prediction": 0.6,
+            "corridor_fraction": 0.05,
+            "corridor_reference": "actual",
+            "minimum_coverage": 0.95,
+            "corridor_coverage": 0.6,
+            "corridor_satisfied": false,
+            "undefined_actual_count": 0,
+            "undefined_prediction_count": 0,
+            "mape_reason": null,
+            "error_variance_reason": null
+          },
+          "optimization": {
+            "status": "converged",
+            "method": "bounded-nelder-mead",
+            "mse": 8.901710087047372,
+            "rmse": 2.9835733755092018,
+            "objective_evaluations": 10,
+            "iterations": 5,
+            "elapsed_seconds": 0.0006931659881956875,
+            "message": "Optimization terminated successfully."
+          }
+        }
+      },
+      {
+        "split_index": 1,
+        "rejection_reasons": {},
+        "candidate": {
+          "structural_key": "{\"function\":\"tan\",\"operand\":{\"base\":{\"type\":\"parameter\"},\"exponent\":{\"type\":\"constant\",\"value\":-0.9136720223484921},\"type\":\"power\"},\"type\":\"unary\"}",
+          "expression": {
+            "type": "unary",
+            "function": "tan",
+            "operand": {
+              "type": "power",
+              "base": {
+                "type": "parameter",
+                "parameter": {
+                  "name": "p0",
+                  "value": 4.197528776820152e-11,
+                  "lower": -30.0,
+                  "upper": 30.0,
+                  "optimizable": true,
+                  "nonlinear": false
+                }
+              },
+              "exponent": {
+                "type": "constant",
+                "value": -0.9136720223484921
+              }
+            }
+          },
+          "formula": "tan((p0)^(-0.913672022348492))",
+          "resolved_formula": "tan((4.19752877682015e-11)^(-0.913672022348492))",
+          "complexity": {
+            "node_count": 4,
+            "depth": 3,
+            "free_parameters": 1,
+            "nonlinear_parameters": 0
+          },
+          "weighted_complexity": 4.5,
+          "train_metrics": {
+            "count": 71,
+            "mae": 2.4137603887162857,
+            "mse": 8.917650884145647,
+            "mape": 11.724884202998778,
+            "rmse": 2.986243607635795,
+            "error_variance": 8.432997987927564,
+            "coverage_5_actual": 0.39436619718309857,
+            "coverage_5_prediction": 0.39436619718309857,
+            "corridor_fraction": 0.05,
+            "corridor_reference": "actual",
+            "minimum_coverage": 0.95,
+            "corridor_coverage": 0.39436619718309857,
+            "corridor_satisfied": false,
+            "undefined_actual_count": 0,
+            "undefined_prediction_count": 0,
+            "mape_reason": null,
+            "error_variance_reason": null
+          },
+          "validation_metrics": {
+            "count": 10,
+            "mae": 2.6,
+            "mse": 12.266638833438677,
+            "mape": 13.886155269037692,
+            "rmse": 3.502376169608096,
+            "error_variance": 11.822222222222221,
+            "coverage_5_actual": 0.5,
+            "coverage_5_prediction": 0.5,
+            "corridor_fraction": 0.05,
+            "corridor_reference": "actual",
+            "minimum_coverage": 0.95,
+            "corridor_coverage": 0.5,
+            "corridor_satisfied": false,
+            "undefined_actual_count": 0,
+            "undefined_prediction_count": 0,
+            "mape_reason": null,
+            "error_variance_reason": null
+          },
+          "optimization": {
+            "status": "converged",
+            "method": "bounded-nelder-mead",
+            "mse": 8.917650884145647,
+            "rmse": 2.986243607635795,
+            "objective_evaluations": 4,
+            "iterations": 2,
+            "elapsed_seconds": 0.0004917909973300993,
+            "message": "Optimization terminated successfully."
+          }
+        }
+      }
+    ]
+  }
+}

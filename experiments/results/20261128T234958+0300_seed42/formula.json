@@ -1,0 +1,29 @@
+{
+  "formula_hash": "57a73b1461ba1bad33aef32e818db6d53151eacd59075b45993ed267ab8f5394",
+  "config_hash": "f52b92c38f12501c68ab8bb81e30c01cd50e5f8dd557d509c6b742a2075d0f2b",
+  "selection_status": "diagnostic_no_corridor_candidate",
+  "selection_rule": "minimum-worst-split-corridor-violation",
+  "expression": {
+    "type": "constant",
+    "value": 21.999410494887663
+  },
+  "readable": "21.9994104948877",
+  "resolved": "21.9994104948877",
+  "parameters": [],
+  "complexity": {
+    "node_count": 1,
+    "depth": 1,
+    "free_parameters": 0,
+    "nonlinear_parameters": 0
+  },
+  "refit": {
+    "status": "converged",
+    "method": "none",
+    "mse": 8.725059298027512,
+    "rmse": 2.953821135076989,
+    "objective_evaluations": 1,
+    "iterations": 0,
+    "elapsed_seconds": 3.245798870921135e-05,
+    "message": "no movable parameters"
+  }
+}

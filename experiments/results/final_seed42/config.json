@@ -1,0 +1,129 @@
+{
+  "run_id": "final_seed42",
+  "created_at": "2026-11-28T23:52:05.964117+03:00",
+  "data": {
+    "csv_path": "/Users/oleg/PycharmProjects/Ermakov/Ermakova10SEM/finallab/ErmakovaFinal/total_incidents.csv",
+    "timestamp_column": "Дата",
+    "target_column": "Кол. инцидентов",
+    "timestamp_format": null,
+    "source_observation_count": 101,
+    "feature_observation_count": 100,
+    "dropped_initial_rows": 1,
+    "history_mode": "actual"
+  },
+  "features": [
+    {
+      "type": "ElapsedTimeFeature",
+      "name": "x",
+      "unit_seconds": 30.0
+    },
+    {
+      "type": "TargetLagFeature",
+      "name": "lag_1",
+      "lag": 1
+    }
+  ],
+  "partition": {
+    "development_size": 80,
+    "control_size": 20,
+    "mode": "expanding_train_actual_history",
+    "splits": [
+      {
+        "train_start": 0,
+        "train_end": 50,
+        "validation_start": 50,
+        "validation_end": 60
+      },
+      {
+        "train_start": 0,
+        "train_end": 60,
+        "validation_start": 60,
+        "validation_end": 70
+      },
+      {
+        "train_start": 0,
+        "train_end": 70,
+        "validation_start": 70,
+        "validation_end": 80
+      }
+    ]
+  },
+  "generator": {
+    "variables": [
+      "x",
+      "lag_1"
+    ],
+    "min_depth": 1,
+    "max_depth": 4,
+    "max_nodes": 15,
+    "unary_functions": [
+      "neg",
+      "abs",
+      "sqrt",
+      "exp",
+      "log",
+      "sin",
+      "cos",
+      "tan",
+      "arcsin",
+      "arccos",
+      "arctan",
+      "sinh",
+      "cosh",
+      "tanh",
+      "asinh",
+      "acosh",
+      "atanh"
+    ],
+    "binary_operators": [
+      "add",
+      "sub",
+      "mul",
+      "div"
+    ],
+    "include_power": true,
+    "variable_probability": 0.65,
+    "parameter_probability": 0.65,
+    "leaf_probability": 0.3,
+    "constant_lower": -30.0,
+    "constant_upper": 30.0,
+    "exponent_lower": -2.0,
+    "exponent_upper": 2.0
+  },
+  "gp": {
+    "population_size": 16,
+    "generations": 8,
+    "seed": 42,
+    "elite_size": 2,
+    "max_parameters": 6,
+    "crossover_probability": 0.45,
+    "point_mutation_probability": 0.2,
+    "subtree_mutation_probability": 0.25,
+    "parameter_mutation_probability": 0.1,
+    "tournament_size": 3,
+    "max_initialization_attempts": 400,
+    "max_generation_attempts": 400,
+    "parameter_mutation_scale": 0.15,
+    "max_operator_attempts": 50,
+    "node_weight": 1.0,
+    "parameter_weight": 0.5,
+    "nonlinear_parameter_weight": 0.5,
+    "minimum_relative_rmse_improvement": 0.05,
+    "rmse_tolerance": 1e-09
+  },
+  "optimization": {
+    "max_evaluations": 250,
+    "tolerance": 1e-09
+  },
+  "corridor": {
+    "reference": "actual",
+    "minimum_coverage": 0.95
+  },
+  "dependency_versions": {
+    "numpy": "2.4.4",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "Pillow": "13.0.0"
+  },
+  "config_hash": "dbec34d898d6d72f6c7c09dae0acda60b754794ec8b7b9a1487e0a290d2419c0"
+}
